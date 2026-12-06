@@ -1,0 +1,5 @@
+model,trained_on,eval_dataset,mAP50,mAP50-95,precision,recall
+baseline,Aegis,aegis,0.8583,0.5300,0.8610,0.8486
+baseline,Aegis,rdd_india,0.0608,0.0214,0.3111,0.0864
+multi_source,Aegis+RDD-India,aegis,0.8701,0.5198,0.8643,0.8474
+multi_source,Aegis+RDD-India,rdd_india,0.2897,0.1156,0.6409,0.3580

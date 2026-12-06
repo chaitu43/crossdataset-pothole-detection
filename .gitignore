@@ -1,0 +1,10 @@
+.env
+datasets/
+runs/
+*.pt
+kaggle_rdd2022_india/
+demo_results/
+*.mp4
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
